@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "normal": {
+    "passed": true,
+    "accepted": 32,
+    "rejected": 8,
+    "sent": 32,
+    "failed": 0,
+    "pending": 0,
+    "maxInFlight": 1,
+    "received": 32
+  },
+  "slow": {
+    "passed": true,
+    "accepted": 32,
+    "rejected": 8,
+    "sent": 32,
+    "failed": 0,
+    "pending": 0,
+    "maxInFlight": 1,
+    "received": 32
+  },
+  "fail": {
+    "passed": true,
+    "accepted": 32,
+    "rejected": 8,
+    "sent": 0,
+    "failed": 1,
+    "pending": 31,
+    "maxInFlight": 1,
+    "received": 1
+  },
+  "timeout": {
+    "passed": true,
+    "accepted": 32,
+    "rejected": 8,
+    "sent": 0,
+    "failed": 1,
+    "pending": 31,
+    "maxInFlight": 1,
+    "received": 1
+  }
+}

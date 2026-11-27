@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "shipName": "TACTICAL STATION",
+  "reducedMotion": false,
+  "weapons": [
+    { "label": "HOMING", "id": "homing", "demoAmmo": 12 },
+    { "label": "NUKE", "id": "nuke", "demoAmmo": 4 },
+    { "label": "MINE", "id": "mine", "demoAmmo": 8 },
+    { "label": "EMP", "id": "emp", "demoAmmo": 6 },
+    { "label": "HVLI", "id": "hvli", "demoAmmo": 24 },
+    { "label": "PHOTON TORPEDO", "id": "photon_torpedo", "demoAmmo": 6 }
+  ]
+}

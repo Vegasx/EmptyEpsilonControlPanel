@@ -1,0 +1,63 @@
+{
+  "passed": true,
+  "core": {
+    "passed": true,
+    "checks": 2055
+  },
+  "ui": {
+    "passed": true,
+    "checks": 108,
+    "pixelComparisons": 27,
+    "dpi": [
+      96,
+      144,
+      192
+    ],
+    "draws": 219,
+    "partialDraws": 218,
+    "vblankWaits": 269,
+    "fallbackWaits": 0
+  },
+  "network": {
+    "normal": {
+      "passed": true,
+      "accepted": 32,
+      "rejected": 8,
+      "sent": 32,
+      "failed": 0,
+      "pending": 0,
+      "maxInFlight": 1,
+      "received": 32
+    },
+    "slow": {
+      "passed": true,
+      "accepted": 32,
+      "rejected": 8,
+      "sent": 32,
+      "failed": 0,
+      "pending": 0,
+      "maxInFlight": 1,
+      "received": 32
+    },
+    "fail": {
+      "passed": true,
+      "accepted": 32,
+      "rejected": 8,
+      "sent": 0,
+      "failed": 1,
+      "pending": 31,
+      "maxInFlight": 1,
+      "received": 1
+    },
+    "timeout": {
+      "passed": true,
+      "accepted": 32,
+      "rejected": 8,
+      "sent": 0,
+      "failed": 1,
+      "pending": 31,
+      "maxInFlight": 1,
+      "received": 1
+    }
+  }
+}
